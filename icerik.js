@@ -16,7 +16,28 @@ const SAYFALAR = [
   { id:"doga",     baslik:"Manzara Fotoğrafı",   kapak:"gorseller/doga-1.jpg",   icerik:[
   ]},
   { id:"sosyal",   baslik:"Postlar",     kapak:"gorseller/sosyal-1.jpg", icerik:[
-
+  { id:"sosyal", baslik:"Postlar", kapak:"gorseller/sosyal-1.jpg", icerik:[
+    "Post Tasarımları/post-01.jpg",
+    "Post Tasarımları/post-02.jpg",
+    "Post Tasarımları/post-03.jpg",
+    "Post Tasarımları/post-04.jpg",
+    "Post Tasarımları/post-05.jpg",
+    "Post Tasarımları/post-06.jpg",
+    "Post Tasarımları/post-07.jpg",
+    "Post Tasarımları/post-08.jpg",
+    "Post Tasarımları/post-09.jpg",
+    "Post Tasarımları/post-10.jpg",
+    "Post Tasarımları/post-11.jpg",
+    "Post Tasarımları/post-12.jpg",
+    "Post Tasarımları/post-13.jpg",
+    "Post Tasarımları/post-14.jpg",
+    "Post Tasarımları/post-15.jpg",
+    "Post Tasarımları/post-16.jpg",
+    "Post Tasarımları/post-17.jpg",
+    "Post Tasarımları/post-18.jpg",
+    "Post Tasarımları/post-19.jpg",
+    "Post Tasarımları/post-20.jpg",
+  ]},
   ]},
   { id:"kimlik",   baslik:"Kurumsal Kimlik",  kapak:"gorseller/logo-1.jpg",   icerik:[
   ]}
