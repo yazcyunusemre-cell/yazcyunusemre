@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proje | Yunus Emre Yazıcı</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* RENKLER: buradan değiştirin */
+:root{--koyu:#1f1e1d;--krem:#f2ede4;--mercan:#f2593f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--krem);color:var(--koyu);line-height:1.6}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.2}
+nav{position:sticky;top:0;z-index:5;background:var(--koyu);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 6%}
+nav a{color:var(--krem);text-decoration:none;font-weight:600;font-size:14px}
+nav div{display:flex;gap:20px}
+nav a:hover{color:var(--mercan)}
+section{padding:70px 6%;text-align:center;scroll-margin-top:50px}
+.koyu{background:var(--koyu);color:var(--krem)}
+h1{font-size:clamp(40px,8vw,86px)}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:12px}
+.sus{color:var(--mercan);letter-spacing:8px;margin-bottom:24px}
+.dar{max-width:680px;margin:0 auto}
+.galeri{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.kart{background:var(--krem);color:var(--koyu);text-decoration:none;text-align:left}
+.gorsel{aspect-ratio:4/3;background:#55514d center/cover;transition:filter .3s;filter:grayscale(1)}
+.kart:hover .gorsel,.kart:focus .gorsel{filter:none}
+.kart{position:relative;display:block}
+.etiket{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:rgba(31,30,29,.6);color:var(--krem);font:700 26px Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;opacity:0;transition:opacity .3s}
+.kart:hover .etiket,.kart:focus .etiket{opacity:1}
+/* Dokunmatik ekranda fare olmadığı için ad altta hep görünür */
+@media (hover:none){.etiket{opacity:1;top:auto;font-size:18px}.gorsel{filter:none}}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:50px;max-width:1000px;margin:30px auto 0;text-align:left}
+.beceri{background:#d9d1c6;margin-bottom:8px}
+.beceri span{display:block;background:var(--mercan);padding:3px 10px;font-size:13px;font-weight:600}
+.buton{display:inline-block;margin:24px 6px 0;background:var(--mercan);color:var(--koyu);padding:12px 26px;text-decoration:none;font-weight:600}
+footer{text-align:center;padding:24px;font-size:13px}
+.liste{columns:3 280px;column-gap:18px;max-width:1100px;margin:0 auto}
+.oge{break-inside:avoid;margin-bottom:18px}
+.oge img,.oge video{display:block;width:100%}
+.oge iframe{display:block;width:100%;border:0;aspect-ratio:9/16}
+.oge iframe.yatay{aspect-ratio:16/9}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">YUNUS EMRE YAZICI</a>
+  <div><a href="index.html#projeler">Projeler</a><a href="hakkimda.html">Hakkımda</a><a href="hakkimda.html#iletisim">İletişim</a></div>
+</nav>
+<section class="koyu" style="min-height:80vh">
+  <h2 id="baslik">Proje</h2>
+  <p class="sus">✦✦✦</p>
+  <div class="liste"></div>
+  <a class="buton" href="index.html#projeler">← Projelere Dön</a>
+</section>
+<footer>© 2026 Yunus Emre Yazıcı</footer>
+<script src="icerik.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get("s");
+const sayfa = SAYFALAR.find(p => p.id === id) || SAYFALAR[0];
+const liste = document.querySelector(".liste");
+document.getElementById("baslik").textContent = sayfa.baslik;
+document.title = sayfa.baslik + " | Yunus Emre Yazıcı";
+for (const yol of sayfa.icerik) {
+  const kutu = document.createElement("div"); kutu.className = "oge";
+  const yt = yol.match(/(?:youtu\.be\/|youtube\.com\/(?:shorts\/|watch\?v=))([\w-]{11})/);
+  const ig = yol.match(/instagram\.com\/(?:[\w.]+\/)?(reel|p)\/([\w-]+)/);
+  let el;
+  if (yt || ig) {
+    el = document.createElement("iframe");
+    el.src = yt ? "https://www.youtube.com/embed/" + yt[1] : `https://www.instagram.com/${ig[1]}/${ig[2]}/embed`;
+    if (yt && !yol.includes("shorts")) el.className = "yatay";
+    el.allowFullscreen = true; el.title = sayfa.baslik;
+  } else if (/\.(mp4|webm)$/i.test(yol)) {
+    el = document.createElement("video"); el.src = yol; el.controls = true; el.preload = "metadata";
+  } else {
+    el = document.createElement("img"); el.src = yol; el.alt = sayfa.baslik; el.loading = "lazy";
+  }
+  kutu.append(el); liste.append(kutu);
+}
+if (!sayfa.icerik.length) { liste.style.columns = "auto"; liste.textContent = "İçerik yakında eklenecek."; }
+</script>
+</body>
+</html>

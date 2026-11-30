@@ -41,7 +41,7 @@ footer{text-align:center;padding:24px;font-size:13px}
 <body>
 <nav>
   <a href="#ust">YUNUS EMRE YAZICI</a>
-  <div><a href="#projeler">Projeler</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim</a></div>
+  <div><a href="#projeler">Projeler</a><a href="hakkimda.html">Hakkımda</a><a href="hakkimda.html#iletisim">İletişim</a></div>
 </nav>
 
 <section id="ust">
@@ -87,25 +87,17 @@ footer{text-align:center;padding:24px;font-size:13px}
 
 <footer>© 2026 Yunus Emre Yazıcı</footer>
 
+<script src="icerik.js"></script>
 <script>
-// PROJELER: her satır bir kart.
-// [kategori, proje adı, görsel dosyası, tıklayınca açılacak bağlantı (video için YouTube/Instagram)]
-const projeler = [
-  ["Reel Video",    "Reel projesi",     "gorseller/reel-1.jpg",     ""],
-  ["Fotoğraf",      "Ürün çekimi",      "gorseller/foto-1.jpg",     ""],
-  ["Fotoğraf",      "Doğa & manzara",   "gorseller/doga-1.jpg",     ""],
-  ["Sosyal Medya",  "Gönderi tasarımı", "gorseller/sosyal-1.jpg",   ""],
-  ["Reklam",        "Reklam kampanyası","gorseller/reklam-1.jpg",   ""],
-  ["Kurumsal Kimlik","Logo çalışması",  "gorseller/logo-1.jpg",     ""]
-];
+// Kartlar icerik.js dosyasındaki listeden oluşur.
 const galeri = document.querySelector(".galeri");
-for (const [kat, ad, resim, link] of projeler) {
+for (const p of SAYFALAR) {
   const a = document.createElement("a");
-  a.className = "kart"; a.setAttribute("aria-label", kat + ": " + ad);
-  a.href = link || resim; a.target = "_blank"; a.rel = "noopener";
-  a.innerHTML = `<div class="gorsel" style="background-image:url('${resim}')"></div><span class="etiket">${kat}</span>`;
+  a.className = "kart"; a.href = "proje.html?s=" + p.id; a.setAttribute("aria-label", p.baslik);
+  a.innerHTML = `<div class="gorsel" style="background-image:url('${p.kapak}')"></div><span class="etiket">${p.baslik}</span>`;
   galeri.append(a);
 }
 </script>
+
 </body>
 </html>
