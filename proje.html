@@ -36,12 +36,20 @@ h2{font-size:clamp(34px,5vw,52px);margin-bottom:12px}
 .beceri span{display:block;background:var(--mercan);padding:3px 10px;font-size:13px;font-weight:600}
 .buton{display:inline-block;margin:24px 6px 0;background:var(--mercan);color:var(--koyu);padding:12px 26px;text-decoration:none;font-weight:600}
 footer{text-align:center;padding:24px;font-size:13px}
-.liste{columns:3 280px;column-gap:18px;max-width:1100px;margin:0 auto}
-.oge{break-inside:avoid;margin-bottom:18px}
-.oge img,.oge video{display:block;width:100%}
+/* Satırda 5 kare; tablette 3, telefonda 2. Sayıyı repeat(5,...) içinden değiştirin */
+.liste{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start;max-width:1400px;margin:0 auto}
+@media (max-width:900px){.liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.liste{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.oge img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in}
+.oge video{display:block;width:100%}
+/* Fare ile üzerine gelince açılan, kırpılmamış önizleme */
+.onizleme{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;background:rgba(10,10,30,.85);pointer-events:none}
+.onizleme[hidden]{display:none}
+.onizleme img{max-width:92vw;max-height:90vh}
 .oge iframe{display:block;width:100%;border:0;aspect-ratio:9/16}
 .oge iframe.yatay{aspect-ratio:16/9}
 </style>
+<link rel="stylesheet" href="stil.css">
 </head>
 <body>
 <nav>
@@ -54,12 +62,18 @@ footer{text-align:center;padding:24px;font-size:13px}
   <div class="liste"></div>
   <a class="buton" href="index.html#projeler">← Projelere Dön</a>
 </section>
+<div class="onizleme" hidden><img alt=""></div>
 <footer>© 2026 Yunus Emre Yazıcı</footer>
 <script src="icerik.js"></script>
 <script>
 const id = new URLSearchParams(location.search).get("s");
 const sayfa = SAYFALAR.find(p => p.id === id) || SAYFALAR[0];
 const liste = document.querySelector(".liste");
+const onizleme = document.querySelector(".onizleme");
+function goster(yol) { onizleme.firstElementChild.src = yol; onizleme.hidden = false; }
+function gizle() { onizleme.hidden = true; }
+document.addEventListener("click", gizle);
+addEventListener("scroll", gizle);
 document.getElementById("baslik").textContent = sayfa.baslik;
 document.title = sayfa.baslik + " | Yunus Emre Yazıcı";
 for (const yol of sayfa.icerik) {
@@ -76,10 +90,14 @@ for (const yol of sayfa.icerik) {
     el = document.createElement("video"); el.src = yol; el.controls = true; el.preload = "metadata";
   } else {
     el = document.createElement("img"); el.src = yol; el.alt = sayfa.baslik; el.loading = "lazy";
+    el.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") goster(yol); });
+    el.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") gizle(); });
+    // Dokunmatik ekranda: dokununca açılır, tekrar dokununca kapanır
+    el.addEventListener("click", e => { e.stopPropagation(); if (e.pointerType !== "mouse") goster(yol); });
   }
   kutu.append(el); liste.append(kutu);
 }
-if (!sayfa.icerik.length) { liste.style.columns = "auto"; liste.textContent = "İçerik yakında eklenecek."; }
+if (!sayfa.icerik.length) { liste.style.display = "block"; liste.textContent = "İçerik yakında eklenecek."; }
 </script>
 </body>
 </html>
