@@ -8,6 +8,10 @@ const SAYFALAR = [
   { id:"reel",     baslik:"Videolar",       kapak:"gorseller/reel-1.jpg",   icerik:[
   ]},
   { id:"fotograf", baslik:"Ürün Fotoğrafı",         kapak:"gorseller/foto-1.jpg",   icerik:[
+        "Ürün Fotoğrafları/urun-01.jpg",
+    "Ürün Fotoğrafları/urun-02.jpg",
+    "Ürün Fotoğrafları/urun-03.png",
+    "Ürün Fotoğrafları/urun-04.jpg",
   ]},
   { id:"doga",     baslik:"Manzara Fotoğrafı",   kapak:"gorseller/doga-1.jpg",   icerik:[
   ]},
