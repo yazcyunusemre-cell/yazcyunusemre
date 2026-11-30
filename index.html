@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yunus Emre Yazıcı | Görsel Tasarım Uzmanı</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* RENKLER: buradan değiştirin */
+:root{--koyu:#1f1e1d;--krem:#f2ede4;--mercan:#f2593f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--krem);color:var(--koyu);line-height:1.6}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:1.2}
+nav{position:sticky;top:0;z-index:5;background:var(--koyu);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 6%}
+nav a{color:var(--krem);text-decoration:none;font-weight:600;font-size:14px}
+nav div{display:flex;gap:20px}
+nav a:hover{color:var(--mercan)}
+section{padding:70px 6%;text-align:center;scroll-margin-top:50px}
+.koyu{background:var(--koyu);color:var(--krem)}
+h1{font-size:clamp(40px,8vw,86px)}
+h2{font-size:clamp(34px,5vw,52px);margin-bottom:12px}
+.sus{color:var(--mercan);letter-spacing:8px;margin-bottom:24px}
+.dar{max-width:680px;margin:0 auto}
+.filtre{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:30px}
+.filtre button{background:none;border:1px solid #666;color:var(--krem);padding:8px 16px;cursor:pointer;font:inherit;font-size:14px}
+.filtre button.aktif{background:var(--mercan);border-color:var(--mercan);color:var(--koyu)}
+.galeri{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.kart{background:var(--krem);color:var(--koyu);text-decoration:none;text-align:left}
+.kart[hidden]{display:none}
+.gorsel{aspect-ratio:4/3;background:#55514d center/cover;transition:filter .3s;filter:grayscale(1)}
+.kart:hover .gorsel,.kart:focus .gorsel{filter:none}
+.kart p{padding:10px 12px;font-weight:600}
+.kart small{display:block;font-weight:400;color:#6b655e}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:50px;max-width:1000px;margin:30px auto 0;text-align:left}
+.beceri{background:#d9d1c6;margin-bottom:8px}
+.beceri span{display:block;background:var(--mercan);padding:3px 10px;font-size:13px;font-weight:600}
+.buton{display:inline-block;margin:24px 6px 0;background:var(--mercan);color:var(--koyu);padding:12px 26px;text-decoration:none;font-weight:600}
+footer{text-align:center;padding:24px;font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#ust">YUNUS EMRE YAZICI</a>
+  <div><a href="#projeler">Projeler</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim</a></div>
+</nav>
+
+<section id="ust">
+  <p class="sus">✦✦✦</p>
+  <h1>Görsel Tasarım Uzmanı</h1>
+  <p class="dar">Fotoğraf ve video hizmetleri, sosyal medya tasarımları, kurumsal kimlik çalışmaları</p>
+</section>
+
+<section id="projeler" class="koyu">
+  <h2>Projeler</h2>
+  <p class="sus">✦✦✦</p>
+  <div class="filtre"></div>
+  <div class="galeri"></div>
+</section>
+
+<section id="hakkimda">
+  <h2>Hakkımda</h2>
+  <p class="sus">✦✦✦</p>
+  <div class="iki">
+    <div>
+      <h3>Merhaba, ben Yunus Emre</h3>
+      <p>Görsel tasarım alanında çalışıyorum. Fotoğraf ve video çekimi, sosyal medya tasarımı ve kurumsal kimlik çalışmaları hazırlıyorum. Doğayı fotoğraflamayı da seviyorum.</p>
+    </div>
+    <div>
+      <h3>Programlar</h3>
+      <!-- ÖRNEK: program adlarını ve çubuk uzunluklarını (width) kendinize göre değiştirin -->
+      <div class="beceri"><span style="width:90%">Photoshop</span></div>
+      <div class="beceri"><span style="width:80%">Illustrator</span></div>
+      <div class="beceri"><span style="width:70%">Premiere Pro</span></div>
+      <div class="beceri"><span style="width:60%">After Effects</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim" class="koyu">
+  <h2>İletişim</h2>
+  <p class="sus">✦✦✦</p>
+  <p>Aklınızda bir proje mi var? Bana yazın.</p>
+  <!-- E-posta ve Instagram adresinizi buraya yazın -->
+  <a class="buton" href="mailto:ornek@eposta.com">E-posta Gönder</a>
+  <a class="buton" href="https://instagram.com/KULLANICI_ADINIZ">Instagram</a>
+</section>
+
+<footer>© 2026 Yunus Emre Yazıcı</footer>
+
+<script>
+// PROJELER: her satır bir kart.
+// [kategori, proje adı, görsel dosyası, tıklayınca açılacak bağlantı (video için YouTube/Instagram)]
+const projeler = [
+  ["Reel Video",    "Reel projesi",     "gorseller/reel-1.jpg",     ""],
+  ["Fotoğraf",      "Ürün çekimi",      "gorseller/foto-1.jpg",     ""],
+  ["Fotoğraf",      "Doğa & manzara",   "gorseller/doga-1.jpg",     ""],
+  ["Sosyal Medya",  "Gönderi tasarımı", "gorseller/sosyal-1.jpg",   ""],
+  ["Reklam",        "Reklam kampanyası","gorseller/reklam-1.jpg",   ""],
+  ["Kurumsal Kimlik","Logo çalışması",  "gorseller/logo-1.jpg",     ""]
+];
+const galeri = document.querySelector(".galeri"), filtre = document.querySelector(".filtre");
+for (const [kat, ad, resim, link] of projeler) {
+  const a = document.createElement("a");
+  a.className = "kart"; a.dataset.kat = kat;
+  a.href = link || resim; a.target = "_blank"; a.rel = "noopener";
+  a.innerHTML = `<div class="gorsel" style="background-image:url('${resim}')"></div><p>${ad}<small>${kat}</small></p>`;
+  galeri.append(a);
+}
+for (const kat of ["Tümü", ...new Set(projeler.map(p => p[0]))]) {
+  const b = document.createElement("button");
+  b.textContent = kat; if (kat === "Tümü") b.className = "aktif";
+  b.onclick = () => {
+    filtre.querySelectorAll("button").forEach(x => x.classList.toggle("aktif", x === b));
+    galeri.querySelectorAll(".kart").forEach(k => k.hidden = kat !== "Tümü" && k.dataset.kat !== kat);
+  };
+  filtre.append(b);
+}
+</script>
+</body>
+</html>
