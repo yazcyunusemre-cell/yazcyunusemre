@@ -19,8 +19,7 @@ const SAYFALAR = [
     "https://www.instagram.com/p/DgP2FfTtUDp/",
     "https://www.instagram.com/p/DfKdGbptDUU/",
     "https://www.instagram.com/p/DfHcqUsNK68/",
-    "https://www.instagram.com/p/DdvZe_HtNK_/",
-        
+    "https://www.instagram.com/p/DdvZe_HtNK_/",     
   ]},
   { id:"fotograf", baslik:"Ürün Fotoğrafı",         kapak:"gorseller/foto-1.jpg",   icerik:[
         "Ürün Fotoğrafları/urun-01.jpg",
