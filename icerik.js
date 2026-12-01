@@ -37,7 +37,6 @@ const SAYFALAR = [
     "Post Tasarımları/post-19.jpg",
     "Post Tasarımları/post-20.jpg",
   ]},
-  ]},
   { id:"kimlik",   baslik:"Kurumsal Kimlik",  kapak:"gorseller/logo-1.jpg",   icerik:[
   ]}
 ];
