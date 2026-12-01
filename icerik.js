@@ -10,7 +10,6 @@ const SAYFALAR = [
     "https://www.youtube.com/watch?v=ZQN_dLg2y5g",
     "https://www.youtube.com/watch?v=mHEHZ2nOySM",
     "https://www.instagram.com/p/DfJ-Kc1sioW/",
-    "https://www.instagram.com/p/DfJ-Kc1sioW/",
     "https://www.instagram.com/p/DY1TsMfsdyW/",
     "https://www.instagram.com/p/Df1uCzMR8w2/",
     "https://www.instagram.com/p/DTNJNzxDPm2/",
