@@ -5,15 +5,15 @@
 //   Instagram "https://www.instagram.com/reel/KOD/",
 //   Video     "videolar/tanitim.mp4",
 const SAYFALAR = [
-  { id:"reel",     baslik:"Videolar",       kapak:"gorseller/reel-1.jpg",   icerik:[
-      { id:"reel", baslik:"Videolar", kapak:"gorseller/reel-1.jpg", icerik:[
+  { id:"reel", baslik:"Videolar", kapak:"gorseller/reel-1.jpg", icerik:[
+    "https://www.youtube.com/watch?v=HUyirEXug-Q",
+    "https://www.youtube.com/watch?v=ZQN_dLg2y5g",
+    "https://www.youtube.com/watch?v=mHEHZ2nOySM",
+    "https://www.instagram.com/p/DfJ-Kc1sioW/",
     "https://www.instagram.com/p/DfJ-Kc1sioW/",
     "https://www.instagram.com/p/DY1TsMfsdyW/",
     "https://www.instagram.com/p/Df1uCzMR8w2/",
     "https://www.instagram.com/p/DTNJNzxDPm2/",
-    "https://www.youtube.com/watch?v=HUyirEXug-Q",
-    "https://www.youtube.com/watch?v=ZQN_dLg2y5g",
-    "https://www.youtube.com/watch?v=mHEHZ2nOySM",
     "https://www.instagram.com/p/DSXUbHZja01/",
     "https://www.instagram.com/p/DP8rjmAiHyv/",
     "https://www.instagram.com/p/DgP2FfTtUDp/",
