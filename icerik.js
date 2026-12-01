@@ -43,7 +43,7 @@ const SAYFALAR = [
   { id:"doga",     baslik:"Manzara Fotoğrafı",   kapak:"gorseller/doga-1.jpg",   icerik:[
   ]},
   { id:"sosyal",   baslik:"Postlar",     kapak:"gorseller/sosyal-1.jpg", icerik:[
-         "Post Tasarımları/post-01.jpg",
+    "Post Tasarımları/post-01.jpg",
     "Post Tasarımları/post-02.jpg",
     "Post Tasarımları/post-03.jpg",
     "Post Tasarımları/post-04.jpg",
@@ -65,5 +65,7 @@ const SAYFALAR = [
     "Post Tasarımları/post-20.jpg",
   ]},
   { id:"kimlik",   baslik:"Kurumsal Kimlik",  kapak:"gorseller/logo-1.jpg",   icerik:[
+    "Logolar/logo-01.jpg",
+    "Logolar/logo-02.jpg",
   ]}
 ];
