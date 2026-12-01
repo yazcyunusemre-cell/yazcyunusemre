@@ -40,7 +40,17 @@ const SAYFALAR = [
     "Ürün Fotoğrafları/urun-17.jpg",
     "Ürün Fotoğrafları/urun-18.jpg",
   ]},
-  { id:"doga",     baslik:"Manzara Fotoğrafı",   kapak:"gorseller/doga-1.jpg",   icerik:[
+   { id:"doga", baslik:"Manzara Fotoğrafı", kapak:"gorseller/doga-1.jpg", icerik:[
+    "Manzara/manzara-01.jpg",
+    "Manzara/manzara-02.jpg",
+    "Manzara/manzara-03.jpg",
+    "Manzara/manzara-04.jpg",
+    "Manzara/manzara-05.jpg",
+    "Manzara/manzara-06.jpg",
+    "Manzara/manzara-07.jpg",
+    "Manzara/manzara-08.jpg",
+    "Manzara/manzara-09.jpg",
+    "Manzara/manzara-10.jpg",
   ]},
   { id:"sosyal",   baslik:"Postlar",     kapak:"gorseller/sosyal-1.jpg", icerik:[
     "Post Tasarımları/post-01.jpg",
