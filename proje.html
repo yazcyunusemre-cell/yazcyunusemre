@@ -48,6 +48,12 @@ footer{text-align:center;padding:24px;font-size:13px}
 .onizleme img{max-width:92vw;max-height:90vh}
 .oge iframe{display:block;width:100%;border:0;aspect-ratio:9/16}
 .oge iframe.yatay{aspect-ratio:16/9}
+  @media (min-width:901px){
+  .liste{grid-template-columns:repeat(15,minmax(0,1fr))}
+  .oge{grid-column:span 3}      /* satırda 5 */
+  .oge.yt{grid-column:span 5}   /* YouTube: satırda 3 */
+}
+@media (max-width:900px){.oge.yt{grid-column:1/-1}}
 </style>
 <link rel="stylesheet" href="stil.css">
 </head>
@@ -80,6 +86,7 @@ for (const yol of sayfa.icerik) {
   const kutu = document.createElement("div"); kutu.className = "oge";
   const yt = yol.match(/(?:youtu\.be\/|youtube\.com\/(?:shorts\/|watch\?v=))([\w-]{11})/);
   const ig = yol.match(/instagram\.com\/(?:[\w.]+\/)?(reel|p)\/([\w-]+)/);
+  if (yt) kutu.classList.add("yt");
   let el;
   if (yt || ig) {
     el = document.createElement("iframe");
