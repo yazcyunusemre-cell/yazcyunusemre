@@ -6,6 +6,21 @@
 //   Video     "videolar/tanitim.mp4",
 const SAYFALAR = [
   { id:"reel",     baslik:"Videolar",       kapak:"gorseller/reel-1.jpg",   icerik:[
+      { id:"reel", baslik:"Videolar", kapak:"gorseller/reel-1.jpg", icerik:[
+    "https://www.instagram.com/p/DfJ-Kc1sioW/",
+    "https://www.instagram.com/p/DY1TsMfsdyW/",
+    "https://www.instagram.com/p/Df1uCzMR8w2/",
+    "https://www.instagram.com/p/DTNJNzxDPm2/",
+    "https://www.youtube.com/watch?v=HUyirEXug-Q",
+    "https://www.youtube.com/watch?v=ZQN_dLg2y5g",
+    "https://www.youtube.com/watch?v=mHEHZ2nOySM",
+    "https://www.instagram.com/p/DSXUbHZja01/",
+    "https://www.instagram.com/p/DP8rjmAiHyv/",
+    "https://www.instagram.com/p/DgP2FfTtUDp/",
+    "https://www.instagram.com/p/DfKdGbptDUU/",
+    "https://www.instagram.com/p/DfHcqUsNK68/",
+    "https://www.instagram.com/p/DdvZe_HtNK_/",
+        
   ]},
   { id:"fotograf", baslik:"Ürün Fotoğrafı",         kapak:"gorseller/foto-1.jpg",   icerik:[
         "Ürün Fotoğrafları/urun-01.jpg",
