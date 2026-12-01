@@ -23,7 +23,7 @@ const SAYFALAR = [
   { id:"fotograf", baslik:"Ürün Fotoğrafı",         kapak:"gorseller/foto-1.jpg",   icerik:[
     "Ürün Fotoğrafları/urun-01.jpg",
     "Ürün Fotoğrafları/urun-02.jpg",
-    "Ürün Fotoğrafları/urun-03.png",
+    "Ürün Fotoğrafları/urun-03.jpg",
     "Ürün Fotoğrafları/urun-04.jpg",
     "Ürün Fotoğrafları/urun-05.jpg",
     "Ürün Fotoğrafları/urun-06.jpg",
