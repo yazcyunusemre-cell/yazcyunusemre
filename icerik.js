@@ -80,6 +80,11 @@ const SAYFALAR = [
     "Post Tasarımları/post-18.jpg",
     "Post Tasarımları/post-19.jpg",
     "Post Tasarımları/post-20.jpg",
+    "Post Tasarımları/post-21.jpg",
+    "Post Tasarımları/post-22.jpg",
+    "Post Tasarımları/post-23.jpg",
+    "Post Tasarımları/post-24.jpg",
+    "Post Tasarımları/post-25.jpg",
   ]},
   { id:"kimlik",   baslik:"Kurumsal Kimlik",  kapak:"gorseller/logo-1.jpg",   icerik:[
     "Logolar/logo-01.jpg",
