@@ -89,5 +89,9 @@ const SAYFALAR = [
   { id:"kimlik",   baslik:"Kurumsal Kimlik",  kapak:"gorseller/logo-1.jpg",   icerik:[
     "Logolar/logo-01.jpg",
     "Logolar/logo-02.jpg",
+    "Logolar/logo-03.jpg",
+    "Logolar/logo-04.jpg",
+    "Logolar/logo-05.jpg",
+    "Logolar/logo-06.jpg",
   ]}
 ];
