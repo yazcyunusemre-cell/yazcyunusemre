@@ -39,6 +39,13 @@ const SAYFALAR = [
     "Ürün Fotoğrafları/urun-16.jpg",
     "Ürün Fotoğrafları/urun-17.jpg",
     "Ürün Fotoğrafları/urun-18.jpg",
+    "Ürün Fotoğrafları/urun-19.jpg",
+    "Ürün Fotoğrafları/urun-20.jpg",
+    "Ürün Fotoğrafları/urun-21.jpg",
+    "Ürün Fotoğrafları/urun-22.jpg",
+    "Ürün Fotoğrafları/urun-23.jpg",
+    "Ürün Fotoğrafları/urun-24.jpg",
+    "Ürün Fotoğrafları/urun-25.jpg",
   ]},
    { id:"doga", baslik:"Manzara Fotoğrafı", kapak:"gorseller/doga-1.jpg", icerik:[
     "Manzara/manzara-01.jpg",
